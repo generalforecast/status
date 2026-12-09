@@ -4,17 +4,17 @@
     "url": "https://app.generalforecast.com/readyz",
     "icon": "https://status.generalforecast.com/favicon.svg",
     "slug": "general-forecast",
-    "status": "down",
+    "status": "up",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
-    "time": 135,
-    "timeDay": 115,
-    "timeWeek": 131,
-    "timeMonth": 132,
-    "timeYear": 135,
+    "time": 134,
+    "timeDay": 105,
+    "timeWeek": 127,
+    "timeMonth": 131,
+    "timeYear": 134,
     "dailyMinutesDown": {}
   }
 ]
